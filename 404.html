@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#161310">
+    <title>AudioLib</title>
+    <style>
+      * { box-sizing: border-box }
+      body { background: #161310; color: #fff5e8; margin: 0; min-height: 100vh; min-height: 100svh;
+        display: grid; place-items: center; text-align: center; font: 1.1rem/1.45 system-ui, sans-serif }
+      main { width: min(100%, 27rem); padding: 2rem 1.5rem }
+      svg { color: #f6b75e; width: 4rem }
+      h1 { margin: .5rem 0; font: bold 2.65rem/1.2 ui-serif, Georgia, serif }
+      p { margin: .75rem 0 1.6rem; color: #e3d8ca; font-variant-numeric: tabular-nums }
+      a { display: block; padding: 1rem; border-radius: 1rem; font-weight: bold;
+        background: #f6b75e; color: #231608; text-decoration: none }
+      a:focus-visible { outline: 3px solid white; outline-offset: 5px }
+      small { display: block; margin-top: 1.25rem; color: #c6b8a8; font-size: .92rem }
+      [hidden] { display: none }
+    </style>
+    <script type="module" crossorigin>function u(t){return t.trim()!==""&&t!=="."&&t!==".."&&!/[/\\\p{Cc}\p{Cf}]/u.test(t)}function p(t,e){const o=/^https:\/\/([^/?#]+)\/b\/([^/?#]+)(?:\?([^#]*))?$/i.exec(t);if(!(!o||o[1].toLowerCase()!==e||/[\u0000-\u001f\u007f]/.test(t)))try{const n=new URL(t);if(n.protocol!=="https:"||n.host!==e||!n.pathname.startsWith("/b/"))return;const c=decodeURIComponent(o[2]);if(!u(c))return;let i,d;for(const s of o[3]?o[3].split("&"):[]){const f=s.indexOf("=");if(f<1)return;const m=decodeURIComponent(s.slice(0,f)),l=decodeURIComponent(s.slice(f+1));if(m==="t"&&i===void 0){if(i=l.trim(),!/^\d+(?:\.\d+)?(?:[eE][+-]?\d+)?$/.test(i)||Number(i)>=2**63)return}else if(m==="rep"&&d===void 0&&u(l))d=l;else return}return{link:n,id:c,time:i,rep:d}}catch{return}}function a(t){let e="audiolib://open?book="+encodeURIComponent(t.id);return t.time!==void 0&&(e+="&t="+encodeURIComponent(t.time)),t.rep!==void 0&&(e+="&rep="+encodeURIComponent(t.rep)),e}const r=p(location.href,"drdangr.github.io");if(r){let t="Слушать с текущей позиции";if(r.time!==void 0){const o=Math.floor(Number(r.time)),n=i=>String(i).padStart(2,"0");t="Позиция в книге · "+[Math.floor(o/3600),n(Math.floor(o/60)%60),n(o%60)].join(":")}document.getElementById("message").textContent=t;const e=document.getElementById("open");e.href=a(r),e.hidden=!1,document.getElementById("install").hidden=!1}</script>
+  </head>
+  <body>
+    <main>
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 39v-8a26 26 0 0 1 52 0v8M22 32v9m10-17v25m10-17v9"/>
+        <rect x="6" y="30" width="10" height="24" rx="5"/>
+        <rect x="48" y="30" width="10" height="24" rx="5"/>
+      </svg>
+      <h1>AudioLib</h1>
+      <p id="message">Ссылка недействительна. Откройте полную ссылку на книгу из чата.</p>
+      <a id="open" hidden>Открыть в AudioLib</a>
+      <small id="install" hidden>Если AudioLib не установлен, откройте ссылку на iPhone с приложением и доступом к вашей библиотеке.</small>
+      <noscript>Для проверки ссылки включите JavaScript.</noscript>
+    </main>
+  </body>
+</html>

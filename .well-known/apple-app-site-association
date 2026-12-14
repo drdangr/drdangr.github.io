@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["R2XBPVF739.com.drdangr.AudioLib"],
+        "components": [{ "/": "/b/*" }]
+      }
+    ]
+  }
+}

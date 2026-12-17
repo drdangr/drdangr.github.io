@@ -1,0 +1,67 @@
+:root{color-scheme:dark;--paper:#171411;--ivory:#f8f1e5;--amber:#f5b24f;--muted:#cfc5b8;--line:#403831}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ivory);font:1.08rem/1.6 system-ui,sans-serif}
+.wrap{width:min(88%,75rem);margin-inline:auto}
+a{color:inherit;text-underline-offset:.26em;text-decoration-thickness:1px;transition:color .18s ease}
+a:hover,a[aria-current=page],.more{color:var(--amber)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:5px}
+nav,footer{display:flex;align-items:center;gap:clamp(1rem,3vw,2.5rem);font-size:.95rem}
+nav{min-height:5.5rem}
+nav a,footer a,.action,.more{display:inline-flex;align-items:center;text-decoration:none;min-height:44px}
+nav a:first-child,footer a:first-child{margin-right:auto;color:var(--ivory);font:600 1.55rem Georgia,serif;letter-spacing:-.05em;gap:.62rem}
+nav svg{width:2rem;color:var(--amber)}
+footer{border-top:1px solid var(--line);padding-block:1.7rem 2.2rem;color:var(--muted)}
+footer a:first-child{font-size:1.2rem}
+h1,h2{font-family:Georgia,'Times New Roman',serif;line-height:1.1;font-weight:400;margin:0;text-wrap:balance}
+h1{letter-spacing:-.045em}
+p{margin:.8em 0 0;color:var(--muted);text-wrap:pretty}
+.hero{background:#1f1913;border-block:1px solid var(--line);overflow:hidden}
+.spread{display:grid;grid-template-columns:46% 54%;align-items:center;min-height:clamp(30rem,62svh,44rem);padding-block:4rem}
+.eyebrow{color:var(--amber);font-size:.86rem;font-weight:550;letter-spacing:.035em}
+.hero h1{font-size:clamp(5.4rem,9.6vw,9.2rem);letter-spacing:-.065em;margin:.08em 0 .13em}
+.hero p{font-size:clamp(1.2rem,1.85vw,1.7rem);max-width:22em;line-height:1.4;margin-top:0}
+.engraving{width:115%;margin-left:-5%;display:block}
+.action{font-size:1rem;gap:1.65rem;font-weight:600;color:#26190a;background:var(--amber);padding:.85rem 1.3rem;border-radius:14px;margin-top:2.2rem;transition:background .2s}
+.action:hover{background:#ffc97c;color:#26190a}
+.action span,.more span{font-size:1.3rem;line-height:1;transition:transform .24s}
+.action:hover span,.more:hover span{transform:translateX(.25rem)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding-block:clamp(3rem,6vw,6rem) 2rem}
+h2{font-size:clamp(1.6rem,2.4vw,2rem);letter-spacing:-.025em}
+.features p{font-size:1rem}
+.note{font-size:.92rem;color:#b6aa9b;padding-bottom:3rem}
+article{width:min(88%,43rem);margin:clamp(2rem,6vw,5.5rem) auto 5rem}
+article h1{font-size:clamp(1.85rem,6vw,4.15rem);margin:.3em 0 .6em;overflow-wrap:anywhere}
+article h2{margin:2em 0 .8em;scroll-margin-top:2em}
+article .lead{font-size:1.25rem}
+article p{line-height:1.75}
+.mail{color:var(--amber);overflow-wrap:anywhere}
+.more{gap:.6em;margin-top:1.65em}
+ol{list-style:decimal-leading-zero;padding-left:2rem;color:var(--muted)}
+li{padding-left:.65rem;margin-bottom:1rem}
+li::marker{color:var(--amber);font-variant-numeric:tabular-nums}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{display:flex;cursor:pointer;justify-content:space-between;gap:1rem;padding-block:1.1em;font-weight:550}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:var(--amber);font-size:1.55rem;line-height:1;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:0 1rem 1.4em 0}
+@media(max-width:760px){
+  nav,footer{flex-wrap:wrap;justify-content:space-between;font-size:.88rem;gap:0 .6rem}
+  nav{padding-block:.65rem .5rem}
+  nav a:first-child,footer a:first-child{width:100%}
+  .spread,.features{grid-template-columns:1fr;gap:1.8rem}
+  .spread{padding:2.4rem 0 1rem}
+  .hero h1{font-size:clamp(4rem,19vw,7.6rem)}
+  .action{margin-top:1.5rem}
+  .engraving{width:min(100%,28rem);margin:auto}
+  .features{padding-top:2.5rem}
+  article h1{font-size:min(7.8vw,3.6rem)}
+}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes enter{from{transform:translateY(12px);opacity:0}}
+  .intro,.engraving{animation:enter .6s ease-out backwards}
+  .engraving{animation-delay:.12s}
+  details[open] p{animation:enter .22s ease-out}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

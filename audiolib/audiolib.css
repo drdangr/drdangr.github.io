@@ -65,3 +65,6 @@ details p{margin:0 1rem 1.4em 0}
   details[open] p{animation:enter .22s ease-out}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.languages{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:1.25rem;font-size:.875rem;color:var(--muted)}
+.languages a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+@media(max-width:760px){.languages{justify-content:flex-start}}

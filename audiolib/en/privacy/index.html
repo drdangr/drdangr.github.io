@@ -14,7 +14,7 @@
   <path d="M6 39v-8a26 26 0 0 1 52 0v8M22 32v9m10-17v25m10-17v9"/>
   <rect x="6" y="30" width="10" height="24" rx="5"/><rect x="48" y="30" width="10" height="24" rx="5"/></svg>AudioLib</a><a href="../support/">Support</a><a href="../privacy/" aria-current="page">Privacy</a></nav>
   <div class="wrap languages"><a lang="en" hreflang="en" href="../../en/privacy/" aria-current="page">English</a><a lang="uk" hreflang="uk" href="../../uk/privacy/">Українська</a><a lang="ru" hreflang="ru" href="../../privacy/">Русский</a></div></header>
-  <main><article><div class="eyebrow">AudioLib for iPhone and iPad · December 22, 2026</div><h1>Privacy Policy</h1>
+  <main><article><div class="eyebrow">AudioLib for iPhone and iPad · December 25, 2026</div><h1>Privacy Policy</h1>
     <div id="policy"><h2>Library</h2>
 <p>You choose folders in Files and confirm imports. AudioLib reads files and their metadata to group books and detect duplicates. By default, the original files stay in their folders. Check the deletion setting for each source before importing.</p>
 <p>Your books, catalog, shelves, edits and listening position are stored in your library in iCloud Drive. Apple syncs them according to your account settings. Your device keeps local copies, settings and information needed to access the folders you select.</p>
@@ -27,8 +27,13 @@
 <p>If you enable book discussions on a device, tapping the discussion card sends the full text of the selected edition or transcript, including unread pages, edition details and your position to the chat. Asking for no spoilers affects the answer. Search and paragraph requests send matching passages and position details. Only share material you have the right to provide to the selected service.</p>
 <p>The AudioLib server processes search queries and text in memory. Each request allows up to five minutes to retrieve the text. For later navigation and bookmarks, the server separately stores references to book locations, paragraph numbers and bookmark labels with the catalog. Bookmarks sync through iCloud.</p>
 <p>The service may receive data as soon as you tap the card, before you send another message. The five-minute window does not limit chat retention. How long the provider keeps conversations and whether it can use data to improve models depend on its policies, your account type and settings.</p>
+<h2>When the assistant reads books itself</h2>
+<p>This is a separate setting, Assistant reads books. It is off by default. If you turn it on, AudioLib saves copies of your book texts and your reading position in the app’s private area of your iCloud. They use your iCloud storage. Audio is not copied there.</p>
+<p>To let the AudioLib server get a text, you sign in once on Apple’s page. We never see your password. Apple gives the server a key that opens only AudioLib’s data in your iCloud, not your files, photos or mail. The server stores this key encrypted.</p>
+<p>A text goes to the chat only after you tap a card, and AudioLib does not open. The server loads the full text of the chosen book, including unread pages, and keeps it in memory for up to ten minutes while the assistant reads it in parts. The text is not written to the server’s disk or logs.</p>
 <h2>Stopping transfers and deleting data</h2>
 <p>To prevent new text transfers, turn off book discussions in Settings on each device. Catalog access stays active. To revoke an assistant’s catalog access, disconnect it in AudioLib settings on the primary device. If you connected both assistants, the other keeps its access.</p>
+<p>To stop the assistant from reading books in iCloud, choose Turn Off Access in the Assistant reads books setting. The server erases the key and AudioLib deletes the copies of texts from your iCloud. If iCloud is unavailable at that moment, the copies are deleted later. The key is also erased when the last assistant disconnects or all access expires. Your books stay in the library.</p>
 <p>After the last assistant disconnects or all access expires, the server removes its working copy of the catalog and related references during the next cleanup. Disconnecting does not undo iCloud changes or delete data from existing chats. Use the relevant service to manage your history or request deletion from Anthropic or OpenAI.</p>
 <h2>Speech recognition</h2>
 <p>With your permission, the app uses on-device speech recognition to match text with short audio clips. You can change this permission in your device’s privacy settings. You can listen without granting it.</p>
